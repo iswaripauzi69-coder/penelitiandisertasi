@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proposal Disertasi - Iswari Pauzi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.18/index.min.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-hero { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); }
+        .card-hover { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+        .card-hover:hover { transform: translateY(-6px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1); }
+        .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease-out, transform 0.6s ease-out; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+        .timeline-line::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 15px;
+            width: 2px;
+            background: #e2e8f0;
+            z-index: 0;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <!-- Navigation -->
+    <nav class="bg-white/90 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center gap-3">
+                    <div class="w-8 h-8 bg-blue-900 rounded-lg flex items-center justify-center text-white font-bold text-sm">IP</div>
+                    <span class="font-semibold text-slate-900 tracking-tight">Disertasi Doktor Pendidikan IPA</span>
+                </div>
+                <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-600">
+                    <a href="#ringkasan" class="hover:text-blue-900 transition-colors">Ringkasan</a>
+                    <a href="#variabel" class="hover:text-blue-900 transition-colors">Variabel Penelitian</a>
+                    <a href="#metodologi" class="hover:text-blue-900 transition-colors">Metodologi</a>
+                    <a href="#tim" class="hover:text-blue-900 transition-colors">Tim Promotor</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="gradient-hero text-white py-24 lg:py-32 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMSIgY3k9IjEiIHI9IjEiIGZpbGw9IiNmZmYiLz48L3N2Zz4=')]"></div>
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <span class="inline-block py-1.5 px-4 rounded-full bg-blue-500/20 border border-blue-400/30 text-blue-100 text-sm font-semibold mb-6 tracking-wide uppercase">
+                Proposal Penelitian 2026
+            </span>
+            <h1 class="text-3xl md:text-5xl font-bold leading-tight mb-8 tracking-tight">
+                Pengembangan Model Praktikum Instrumentasi Klinik Berbasis Proyek untuk Meningkatkan Pemahaman Konsep, Keterampilan Proses Sains, dan Kreativitas Mahasiswa
+            </h1>
+            <div class="flex flex-col md:flex-row justify-center items-center gap-8 mt-12 text-left">
+                <div class="bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20 w-full md:w-auto min-w-[280px]">
+                    <p class="text-blue-200 text-xs uppercase tracking-wider mb-2 font-semibold">Peneliti Utama</p>
+                    <p class="text-xl font-bold">Iswari Pauzi</p>
+                    <p class="text-sm text-blue-100 mt-1">NIM: I3E022005</p>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20 w-full md:w-auto min-w-[280px]">
+                    <p class="text-blue-200 text-xs uppercase tracking-wider mb-2 font-semibold">Institusi</p>
+                    <p class="text-xl font-bold">Universitas Mataram</p>
+                    <p class="text-sm text-blue-100 mt-1">Program Studi Doktor Pendidikan IPA</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Ringkasan Section -->
+    <section id="ringkasan" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4">Ringkasan Penelitian</h2>
+                <div class="w-20 h-1.5 bg-blue-900 mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100 card-hover fade-in">
+                    <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-blue-900" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Latar Belakang</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">
+                        Pembelajaran praktikum di bidang kesehatan masih minim dan sering kali tidak efektif dalam mengembangkan kemampuan kognitif dan psikomotorik. Diperlukan model pembelajaran inovatif yang mengintegrasikan pendekatan berbasis proyek untuk menjembatani teori dan praktik.
+                    </p>
+                </div>
+
+                <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100 card-hover fade-in" style="transition-delay: 100ms;">
+                    <div class="w-12 h-12 bg-indigo-100 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-indigo-900" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Tujuan Penelitian</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">
+                        Menghasilkan model praktikum Instrumentasi Klinik berbasis proyek yang valid, praktis, dan efektif dalam meningkatkan pemahaman konsep, keterampilan proses sains (KPS), serta kreativitas mahasiswa kesehatan.
+                    </p>
+                </div>
+
+                <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100 card-hover fade-in" style="transition-delay: 200ms;">
+                    <div class="w-12 h-12 bg-emerald-100 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-emerald-900" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Manfaat</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">
+                        Memberikan kontribusi nyata bagi dunia pendidikan kesehatan melalui model pembelajaran yang holistik, mempersiapkan tenaga kesehatan yang kompeten, inovatif, dan responsif terhadap kebutuhan masyarakat.
+                    </p>
+                </div>
+            </div>
+            <p class="text-center text-slate-500 text-sm mt-12 fade-in">
+                *Model ini mengintegrasikan aspek kognitif, psikomotorik, dan afektif secara optimal melalui sintaks praktikum yang terstruktur.
+            </p>
+        </div>
+    </section>
+
+    <!-- Variabel Penelitian Section -->
+    <section id="variabel" class="py-20 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4">Variabel & Indikator Penelitian</h2>
+                <div class="w-20 h-1.5 bg-blue-900 mx-auto rounded-full"></div>
+                <p class="text-slate-600 mt-4 max-w-2xl mx-auto">Model praktikum ini dirancang untuk secara simultan meningkatkan tiga dimensi utama kompetensi mahasiswa.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Variabel 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200 card-hover fade-in">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-900 font-bold">1</div>
+                        <h3 class="text-lg font-bold text-slate-900">Pemahaman Konsep</h3>
+                    </div>
+                    <ul class="space-y-3 text-sm text-slate-600">
+                        <li class="flex items-start gap-2">
+                            <svg class="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span>Menjelaskan prinsip kerja alat secara ilmiah.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <svg class="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span>Menginterpretasi hubungan antar komponen alat.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <svg class="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span>Menganalisis dan mengevaluasi prosedur penggunaan.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Variabel 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200 card-hover fade-in" style="transition-delay: 100ms;">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-full bg-indigo-100 flex items-center justify-center text-indigo-900 font-bold">2</div>
+                        <h3 class="text-lg font-bold text-slate-900">Keterampilan Proses Sains</h3>
+                    </div>
+                    <ul class="space-y-3 text-sm text-slate-600">
+                        <li class="flex items-start gap-2">
+                            <svg class="w-5 h-5 text-indigo-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span>Mengamati dan mengklasifikasikan komponen alat.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <svg class="w-5 h-5 text-indigo-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span>Menafsirkan data dan meramalkan hasil pengukuran.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <svg class="w-5 h-5 text-indigo-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span>Merancang percobaan dan mengomunikasikan hasil.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Variabel 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200 card-hover fade-in" style="transition-delay: 200ms;">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-900 font-bold">3</div>
+                        <h3 class="text-lg font-bold text-slate-900">Kreativitas Mahasiswa</h3>
+                    </div>
+                    <ul class="space-y-3 text-sm text-slate-600">
+                        <li class="flex items-start gap-2">
+                            <svg class="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span><strong>Fluency:</strong> Menghasilkan berbagai alternatif solusi.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <svg class="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span><strong>Flexibility:</strong> Menggunakan pendekatan yang bervariasi.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <svg class="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span><strong>Originality & Elaboration:</strong> Ide unik dan pengembangan rinci.</span>
+                        </li>
+            </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Metodologi Section -->
+    <section id="metodologi" class="py-20 bg-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4">Metodologi Penelitian</h2>
+                <div class="w-20 h-1.5 bg-blue-900 mx-auto rounded-full"></div>
+                <p class="text-slate-600 mt-4">Menggunakan model <em>Research and Development</em> (R&D) adaptasi Sugiyono Level 4.</p>
+            </div>
+
+            <div class="relative timeline-line space-y-12 pl-4 md:pl-0 fade-in">
+                <!-- Step 1 -->
+                <div class="relative md:grid md:grid-cols-5 md:gap-8 items-center group">
+                    <div class="hidden md:block col-span-1 text-right pr-8">
+                        <span class="text-sm font-bold text-blue-900 uppercase tracking-wider">Tahap 1</span>
+                        <h4 class="text-lg font-semibold text-slate-900">Studi Pendahuluan</h4>
+                    </div>
+                    <div class="absolute left-0 md:left-auto md:relative md:col-span-1 flex items-center justify-center z-10">
+                        <div class="w-8 h-8 rounded-full bg-blue-900 border-4 border-white shadow-md group-hover:scale-110 transition-transform"></div>
+                    </div>
+                    <div class="md:col-span-3 pl-12 md:pl-0 bg-slate-50 p-6 rounded-xl border border-slate-100">
+                        <h4 class="md:hidden text-lg font-semibold text-slate-900 mb-2">Studi Pendahuluan</h4>
+                        <p class="text-slate-600 text-sm">Studi literatur, observasi awal, dan wawancara untuk memetakan permasalahan pada mata kuliah Instrumentasi Klinik di Politeknik Kesehatan Mataram.</p>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative md:grid md:grid-cols-5 md:gap-8 items-center group">
+                    <div class="hidden md:block col-span-1 text-right pr-8">
+                        <span class="text-sm font-bold text-blue-900 uppercase tracking-wider">Tahap 2</span>
+                        <h4 class="text-lg font-semibold text-slate-900">Uji Ahli</h4>
+                    </div>
+                    <div class="absolute left-0 md:left-auto md:relative md:col-span-1 flex items-center justify-center z-10">
+                        <div class="w-8 h-8 rounded-full bg-blue-700 border-4 border-white shadow-md group-hover:scale-110 transition-transform"></div>
+                    </div>
+                    <div class="md:col-span-3 pl-12 md:pl-0 bg-slate-50 p-6 rounded-xl border border-slate-100">
+                        <h4 class="md:hidden text-lg font-semibold text-slate-900 mb-2">Uji Ahli</h4>
+                        <p class="text-slate-600 text-sm">Validasi draf model, RPS, LKPM, dan instrumen oleh 6 validator ahli menggunakan indeks validitas Aiken's V dan reliabilitas Percentage of Agreement (PA).</p>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative md:grid md:grid-cols-5 md:gap-8 items-center group">
+                    <div class="hidden md:block col-span-1 text-right pr-8">
+                        <span class="text-sm font-bold text-blue-900 uppercase tracking-wider">Tahap 3</span>
+                        <h4 class="text-lg font-semibold text-slate-900">Uji Kelompok Kecil</h4>
+                    </div>
+                    <div class="absolute left-0 md:left-auto md:relative md:col-span-1 flex items-center justify-center z-10">
+                        <div class="w-8 h-8 rounded-full bg-blue-500 border-4 border-white shadow-md group-hover:scale-110 transition-transform"></div>
+                    </div>
+                    <div class="md:col-span-3 pl-12 md:pl-0 bg-slate-50 p-6 rounded-xl border border-slate-100">
+                        <h4 class="md:hidden text-lg font-semibold text-slate-900 mb-2">Uji Kelompok Kecil</h4>
+                        <p class="text-slate-600 text-sm">Uji coba pada 2 kelompok (masing-masing 5 mahasiswa) untuk mendapatkan umpan balik awal dan melakukan revisi menuju draf model tahap 3.</p>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="relative md:grid md:grid-cols-5 md:gap-8 items-center group">
+                    <div class="hidden md:block col-span-1 text-right pr-8">
+                        <span class="text-sm font-bold text-blue-900 uppercase tracking-wider">Tahap 4</span>
+                        <h4 class="text-lg font-semibold text-slate-900">Uji Lapangan Terbatas</h4>
+                    </div>
+                    <div class="absolute left-0 md:left-auto md:relative md:col-span-1 flex items-center justify-center z-10">
+                        <div class="w-8 h-8 rounded-full bg-emerald-600 border-4 border-white shadow-md group-hover:scale-110 transition-transform"></div>
+                    </div>
+                    <div class="md:col-span-3 pl-12 md:pl-0 bg-slate-50 p-6 rounded-xl border border-slate-100">
+                        <h4 class="md:hidden text-lg font-semibold text-slate-900 mb-2">Uji Lapangan Terbatas</h4>
+                        <p class="text-slate-600 text-sm">Eksperimen <em>one group pretest-posttest</em> pada 50 mahasiswa (Kelas A). Analisis keefektifan menggunakan uji N-Gain untuk mengukur peningkatan pemahaman, KPS, dan kreativitas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tim Promotor Section -->
+    <section id="tim" class="py-20 bg-slate-900 text-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-3xl font-bold mb-4">Tim Promotor</h2>
+                <div class="w-20 h-1.5 bg-blue-400 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Promotor -->
+                <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 text-center card-hover fade-in">
+                    <div class="w-20 h-20 bg-blue-900/50 rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold text-blue-200 border-2 border-blue-700">AH</div>
+                    <h3 class="text-xl font-bold mb-2">Prof. Dr. Aliefman Hakim, M.Si.</h3>
+                    <p class="text-blue-300 text-sm font-semibold uppercase tracking-wider mb-4">Promotor Utama</p>
+                    <p class="text-slate-400 text-sm">NIP. 198103272005011003</p>
+                </div>
+
+                <!-- Ko-Promotor 1 -->
+                <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 text-center card-hover fade-in" style="transition-delay: 100ms;">
+                    <div class="w-20 h-20 bg-indigo-900/50 rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold text-indigo-200 border-2 border-indigo-700">AD</div>
+                    <h3 class="text-xl font-bold mb-2">Prof. Drs. Aris Doyan, M.Si, Ph.D</h3>
+                    <p class="text-indigo-300 text-sm font-semibold uppercase tracking-wider mb-4">Ko-Promotor 1</p>
+                    <p class="text-slate-400 text-sm">NIP. 196711151997031001</p>
+                </div>
+
+                <!-- Ko-Promotor 2 -->
+                <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 text-center card-hover fade-in" style="transition-delay: 200ms;">
+                    <div class="w-20 h-20 bg-emerald-900/50 rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold text-emerald-200 border-2 border-emerald-700">GH</div>
+                    <h3 class="text-xl font-bold mb-2">Prof. Dr. Gito Hadiprayitno, M.Si</h3>
+                    <p class="text-emerald-300 text-sm font-semibold uppercase tracking-wider mb-4">Ko-Promotor 2</p>
+                    <p class="text-slate-400 text-sm">NIP. 197104081998031002</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-8 mb-8">
+                <div>
+                    <h5 class="text-white font-bold text-lg mb-4">Program Studi Doktor Pendidikan IPA</h5>
+                    <p class="text-sm leading-relaxed max-w-md">
+                        Pasca Sarjana, Universitas Mataram.<br>
+                        Jl. Majapahit No. 62, Mataram, Nusa Tenggara Barat.
+                    </p>
+                </div>
+                <div class="md:text-right">
+                    <h5 class="text-white font-bold text-lg mb-4">Tahun Akademik</h5>
+                    <p class="text-3xl font-bold text-white">2025 / 2026</p>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 pt-8 text-center text-sm">
+                <p>&copy; 2026 Iswari Pauzi. Proposal Disertasi. Hak Cipta Dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll Animation Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.fade-in').forEach(el => {
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>
+
